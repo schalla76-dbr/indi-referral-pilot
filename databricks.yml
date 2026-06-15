@@ -1,0 +1,18 @@
+bundle:
+  name: indi-referral-pilot
+
+resources:
+  apps:
+    app:
+      name: "indi-referral-pilot"
+      description: "A Databricks App powered by AppKit"
+      source_code_path: ./
+      # Uncomment to enable on behalf of user API scopes. Available scopes: sql, dashboards.genie, files.files, serving.serving-endpoints
+      # user_api_scopes:
+      #   - sql
+
+targets:
+  default:
+    default: true
+    workspace:
+      host: https://dbc-4f56d48b-fd0d.cloud.databricks.com
